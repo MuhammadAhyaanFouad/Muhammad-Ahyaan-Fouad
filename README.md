@@ -6,3 +6,4 @@ My Socials!
 - [LinkedIn] : https://linkedin.com/in/muhammadahyaanfouad
 - [W3Schools] : https://www.w3profile.com/MuhammadAhyaanFouad/
 - [freeCodeCamp] : https://www.freecodecamp.org/MuhammadAhyaanFouad
+- [Facebook] : https://www.facebook.com/profile.php?id=61585061503039
